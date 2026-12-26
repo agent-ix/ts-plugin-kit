@@ -28,6 +28,12 @@ title: "Master Requirements Specification"
 
 ## 1. Purpose
 
+The callback-driven loader is withdrawn for the native host. The ix-module contract defines routes and the Rust marketplace admits packages. The toolkit has no general npm successor.
+The specification below records the published TypeScript interface for
+pinned consumers. Keep its identifiers as historical migration evidence.
+See [FR-206](https://github.com/agent-ix/ix-cli/blob/main/spec/functional/host/FR-206-retire-typescript-packages.md)
+and the [consumer record](../retirement.md) for the hold points.
+
 This document defines the **scope, intent, and governing requirements framework**
 for `@agent-ix/ts-plugin-kit`.
 
@@ -38,8 +44,8 @@ It establishes:
 - The authoritative structure for requirements, verification, and change control
 - The contract that keeps the library framework-agnostic and dependency-free
 
-`@agent-ix/ts-plugin-kit` is the **install mechanism** shared by Agent IX CLIs
-and any other host (the `ix` CLI, `quoin`, a future desktop app). It knows
+`@agent-ix/ts-plugin-kit` is the **install mechanism** of TypeScript-era Agent IX CLIs
+such as the former npm `ix` CLI. It knows
 nothing about oclif, Filament, or any particular plugin payload: a host supplies
 a `readName` callback and a target directory and decides what to do with the
 resolved files. The IX-specific adapter that wires this library into oclif and

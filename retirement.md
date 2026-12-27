@@ -32,7 +32,7 @@ package is in scope. This is text for the owner to review.
 
 1. Retain the exact head and the installed dependency report of every consumer.
    Attach its migration tests or the decision to drop it to AGE-2382.
-2. Confirm the Rust switch, the closed rollback window and the completed core handoff.
+2. Confirm the Rust switch and the completed core handoff.
    Keep all installed historical versions available for recovery.
 3. Obtain recorded owner clearance before sending a registry notice. Confirm
    that an exact historical version and its locked dependencies still install.
